@@ -1,3 +1,3 @@
-[Modding](https://github.com/matthyno/Isotopeia/wiki/Modding)
+### [Modding](https://github.com/matthyno/Isotopeia/wiki/Modding)
 
-[1 Docs](https://github.com/matthyno/Isotopeia/wiki/Modding-docs)
+[1, Docs](https://github.com/matthyno/Isotopeia/wiki/Modding-docs)
