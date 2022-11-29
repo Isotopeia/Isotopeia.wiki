@@ -23,6 +23,6 @@ You can do the same cycle with any other currencies, but these are the end goals
 
   Electron: Marx generator (cost: 100000 electrons)
 
-  Up quark: Quark fusor (cost: 1000000 up quarks)
+  Up quark: Quark collision chamber (cost: 10000000000000000 up quarks)
   
 </details>
