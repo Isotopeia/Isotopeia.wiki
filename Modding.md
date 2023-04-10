@@ -1,1 +1,1 @@
-Modding was introduced in v1.4.0 and is a way of adding new buildings or "subsidies" to Isotopeia's game without hardcoding them in to the game and making a new release.
+Modding was introduced in v1.4.0 and is a way of adding new buildings to Isotopeia's game without hardcoding them in to the game and making a new release.
