@@ -7,4 +7,4 @@ The formula for prestiging looks as follows:
 Basically, you need at least 1.07349\*10^7 electrons, 6.70662\*10^13 electron neutrinos, or 8.6414\*10^22 up quarks for 1 positron.
 
 ## What do positrons do?
-All they do is multiply EVERY BUILDING'S OUTPUT by the number of positrons you have.
+All they do is multiply EVERY BUILDING'S OUTPUT by the number of positrons you have plus 1 (so that you don't get zero building output).
