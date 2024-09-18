@@ -21,8 +21,8 @@ You can do the same cycle with any other currencies, but these are the end goals
   
   Electron Neutrino: Black hole simulation chamber (cost: 500000000000000000000 electron neutrinos)
 
-  Electron: Marx generator (cost: 100000 electrons)
+  Electron: Tokamak fusion reactor (cost: 30000000000 electrons)
 
-  Up quark: Quark collision chamber (cost: 10000000000000000 up quarks)
+  Up quark: Cyclotron (cost: 500000000000000000000 up quarks)
   
 </details>
