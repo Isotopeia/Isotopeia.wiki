@@ -1,9 +1,9 @@
 # The beginning
-You're probably going to want an autoclicker for the start, but it gets obsolete quick.
+You're probably going to want an autoclicker for the start. Your gain per click is always equal to the floor of a fifteenth of your per-second gain for that currency, plus 1 (written in JavaScript as `Math.floor(perSecond/15)+1`).
 
-Start by clicking 100 Electron Neutrinos (V<sub>e</sub>s), and 100 Electrons (e<sup>-</sup>s).
+Start by clicking 100 electron neutrinos (V<sub>e</sub>s), 100 electrons (e<sup>-</sup>s), and 100 up quarks (us).
 
-Then, get both a radioactive beta decay machine (costs 100 electrons) and a bubble chamber (costs 100 electron neutrinos).
+Then, get both a radioactive beta decay machine (costs 100 electrons), a bubble chamber (costs 100 electron neutrinos), and a quark generator (costs 10 up quarks).
 
 # The cycle
 
@@ -21,7 +21,7 @@ You can do the same cycle with any other currencies, but these are the end goals
   
   Electron Neutrino: Black hole simulation chamber (cost: 500000000000000000000 electron neutrinos)
 
-  Electron: Tokamak fusion reactor (cost: 800000000000000 electrons)
+  Electron: Artificial universe (cost: 800000000000000 electrons)
 
   Up quark: Cyclotron (cost: 500000000000000000000 up quarks)
   
