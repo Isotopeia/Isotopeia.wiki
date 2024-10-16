@@ -1,1 +1,1 @@
-<a href="https://isotopeia.matthy.dev/">the game</a> | <a href="https://isotopeia.matthy.dev/devlog.html">devlog</a>
+<a href="https://github.com/Isotopeia/Isotopeia/blob/main/LICENSE">(C)</a> 2024 <a href="https://matthy.dev/">matthy.dev</a> | <a href="https://isotopeia.matthy.dev/">the game</a> | <a href="https://isotopeia.matthy.dev/devlog.html">devlog</a>
